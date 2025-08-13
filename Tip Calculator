@@ -1,0 +1,22 @@
+# A tip calculator 
+
+# Ask for customer's bill and set a system to only accept valid numbers
+while True:
+    try:
+        bill_amount = float(input("What's your bill amount? "))
+    except ValueError:
+        print("Please enter a valid number ")
+    else:
+        break
+# Ask for the standard tip percentage
+tip_percentage = float(input("What's your tip percentage? "))
+# Add bill amount to tip percentage then divide it by 100
+tip = (bill_amount * tip_percentage / 100)
+# Result for tip
+print(tip)
+# Ask user if he/she wants the total amount
+input("Would you like to know the total amount? ")
+# Add bill amount and tip
+total = float(bill_amount + tip)
+# Total Amount
+print(total)
